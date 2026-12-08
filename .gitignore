@@ -1,0 +1,40 @@
+# IntelliJ IDEA
+.idea/
+
+# VS Code (на случай, если иногда пользуетесь им)
+.vscode/
+
+# Операционная система
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Зависимости Node.js
+node_modules/
+
+# Секреты и настройки окружения
+.env
+.env.local
+
+# Логи и временные файлы
+*.log
+npm-debug.log*
+
+# Результаты сборки
+dist/
+build/
+
+# Тесты и покрытие
+coverage/
+
+# Файлы Docker
+*.pid
+
+# Python (на всякий случай, если пригодятся скрипты)
+__pycache__/
+*.pyc
+.venv/
+
+# draw.io временные файлы
+*.drawio.bak
+*.dtmp
